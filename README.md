@@ -1,8 +1,8 @@
-# Preguntas correctas — grandes preguntas, diversas respuestas
+# questions_answers — grandes preguntas, diversas respuestas
 
 Corpus de filosofía comparada: preguntas filosóficas, cada una respondida desde un gran número de tradiciones (católica, sufí, budista, vedānta, etc.; la app web habla de 185 tradiciones). Sobre ese corpus hay un libro en curso en español («Las preguntas correctas»), una app web de consulta en Cloudflare y un sistema RAG sobre el corpus y la Vedabase.
 
-Es un clon del repositorio `questions_answers`, más avanzado que la carpeta `~/git_projects/questions_answers` (tiene `consolidado/` y los últimos commits).
+La carpeta `~/git_projects/preguntas_correctas` es otro clon del mismo remoto.
 
 ## Estructura
 
