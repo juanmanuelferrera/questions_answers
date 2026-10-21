@@ -46,7 +46,8 @@ Base de datos HTML: `python3 parse_data.py` y `python3 inject_data.py` (orden y 
 - Feb-2026: correcciones de estilo en el libro (leísmo, diálogos, prefijos «Escena:»/«Diálogo:»).
 - 28-mar-2026: limpieza del proyecto.
 - 10-oct-2026: commits WIP; se deja de versionar la salida de máquina.
-- 11-oct-2026: último commit, «Trabajo sin comitear (23 ficheros)», que añade `consolidado/`.
+- 11-oct-2026: commit «Trabajo sin comitear (23 ficheros)», que añade `consolidado/`.
+- 18-oct-2026: `PROGRESS.md` recoge el estado traído de `tasks.org` (retirado ese día).
 
 ## Repositorio
 
