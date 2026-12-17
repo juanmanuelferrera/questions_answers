@@ -1,0 +1,37 @@
+
+# Ignore .env file
+.env
+.DS_Store
+
+# Large embedding and data files
+*.json
+*.ndjson
+*.sql
+*.db
+*.log
+
+# Wrangler state
+.wrangler/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Exceptions - keep configuration files
+!package.json
+!package-lock.json
+!tsconfig.json
+!wrangler.toml
+!wrangler.translate.toml
+!test_query.json
+!test_query_expansion.json
+!test_hybrid_search.json
+
+# --- añadido por limpiar-basura.sh ---
+.DS_Store
+__pycache__/
+*.pyc
+*~
+\#*\#
+.\#*
+*.log

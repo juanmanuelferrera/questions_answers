@@ -52,3 +52,8 @@ Base de datos HTML: `python3 parse_data.py` y `python3 inject_data.py` (orden y 
 ## Repositorio
 
 `https://github.com/juanmanuelferrera/questions_answers.git` (remoto `origin`, compartido con `questions_answers/`).
+
+## Repositorios integrados
+
+- **Raíz (`.`):** corpus principal de filosofía comparada, web en Cloudflare y sistema RAG.
+- **`preguntas_correctas/`** — versión paralela/libro en curso («Las preguntas correctas»), web y RAG integrados desde el repo `preguntas_correctas`.
